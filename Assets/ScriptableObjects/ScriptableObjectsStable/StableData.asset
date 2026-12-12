@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44ab722576a509847b21ca8db9022db5, type: 3}
+  m_Name: StableData
+  m_EditorClassIdentifier: 
+  horseSelectPrefab: {fileID: 8427244776192603362, guid: 4c9484429b542714da43a4bb4ccb131f, type: 3}
+  prefabName: horseSelectPrefab
+  HorseOption:
+  - {fileID: 11400000, guid: 931d4b632922e4a47a34044c2d5fc5e4, type: 2}
+  - {fileID: 11400000, guid: 0f1673331fa1e7045854dab90a81b3d8, type: 2}
+  - {fileID: 11400000, guid: b268f4f238104ca4d9ef693241f88466, type: 2}
+  - {fileID: 11400000, guid: 76538e109748c8b439fe20654fd95919, type: 2}
